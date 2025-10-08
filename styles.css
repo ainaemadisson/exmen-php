@@ -1,0 +1,332 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+
+.menu{
+    background-image: url("img/Images\ de\ Fond\ Degrade\ –\ Téléchargement\ gratuit\ sur\ Freepik.jpg");
+    background-position: center;
+}
+
+#monmenu{
+    height: 80px;
+    align-content: center;
+    
+    display: flex;
+    justify-content: space-around;
+
+    .key-sign{
+        flex: .35;
+        /* background-color: rebeccapurple; */
+
+        >a{
+            color: white;
+            border: solid 2px white;
+            border-radius: 3px;
+        }
+
+        >a:hover{
+            background-color: white;
+            transition: all 0.5s ease-in-out;
+            color: black;
+            /* font-weight: 700; */
+        }
+    }
+    .key-logo{
+        flex: .15;
+    }
+
+    
+    >div{
+        /* background: red; */
+        align-content: center;
+        text-align: center;
+
+        >a{
+            padding: .7vh 1vw;
+           border-radius: 2.5px;
+        }
+    }
+}
+
+.nav-logo{
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+}
+
+.niveau1>li>a{
+    color: white;
+    font-family: "Inter";
+    font-weight: 800;
+    padding: 1.2vh 1.5vw;
+}
+.niveau1>li>a:hover{
+    background-color: rgba(255, 255, 255, 0.155);
+    border-radius: 5px;
+}
+.niveau2>li>a{
+    color: white;        
+    padding: .75vh 1vw;
+    display: flex;
+}
+.niveau3>li>a{
+    color: white;
+    padding: .75vh 1vw;
+    display: flex;
+}
+
+.niveau1{
+    display: flex;
+    width: max-content;
+    margin: auto;
+
+    .niv1{
+        display: none;
+    }
+
+    >li{
+        position: relative;
+    }
+} 
+
+
+
+.niveau2 {
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: -500px;
+    background: rgba(6, 6, 108, 0.924);
+    z-index: 10;
+    
+    >li{
+        position: relative;
+        >a{
+            padding: .75vh 1vw;
+            display: flex;
+
+        }
+        
+    }
+
+    >li::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background-color: rgb(255, 255, 255);
+        transition: width 0.5s ease-out;
+        z-index: 10;
+    }
+    
+    li:hover::after {
+        width: 100%;
+    }
+}
+.niveau1 {
+    position: relative; 
+}
+
+.niveau1 > li {
+    position: relative; 
+}
+
+.niveau2, .niveau3 {
+    display: block; 
+    position: absolute;
+    width: 200px; 
+    z-index: 1;
+    opacity: 10; 
+    visibility: hidden; 
+    line-height: 1.4rem;
+}
+
+.niveau2 {
+
+    top: 1.2rem;
+    left: 0; 
+}
+
+.niveau3 {
+    background: rgba(6, 6, 108, 0.924);
+    /* padding: 5px; */
+    top: 0;
+    left: 100%;
+    
+    >li {
+        position: relative;
+    }
+
+    >li::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background-color: rgb(255, 255, 255);
+        transition: width 0.5s ease-out;
+        z-index: 10;
+    }
+    
+    li:hover::after {
+        width: 100%;
+    }
+    
+}
+
+.niveau1 > li:hover > .niveau2 {
+    opacity: 1;
+    visibility: visible;
+}
+
+.niveau2 > li:hover > .niveau3,
+.niveau3:hover {
+    opacity: 1;
+    visibility: visible;
+}
+
+.niveau4 {
+    background: rgba(6, 6, 108, 0.924);
+    padding: 5px;
+    top: 0;
+    left: 100%;
+    position: absolute;
+    width: 200px;
+    z-index: 5;
+    opacity: 0;
+    visibility: hidden;
+
+    >li>a{
+        color: white;
+        padding: .5vh .75vw;
+        display: flex;
+    }
+}
+
+/* Affichage au survol du niveau 3 */
+.niveau3 > li:hover > .niveau4,
+.niveau4:hover {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+} */
+
+.corps{
+    position: relative;
+    background-image: url('img/fond\ 3.jpg');
+    background-size: cover; 
+    background-position-y: 30%; 
+    height: 65vh; 
+    color: white; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    >h1{
+        font-size: 44px;
+        z-index: 10;
+        span{
+            font-size: 34px;
+            z-index: 10;
+        }
+    }
+}
+
+.corps::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.168); 
+    z-index: 1;
+}
+
+.box-footer{
+    display: flex;
+    background-image: url("img/Images\ de\ Fond\ Degrade\ –\ Téléchargement\ gratuit\ sur\ Freepik.jpg");
+    position: relative;
+    padding: 1rem 0;
+}
+
+.box-footer::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.168); 
+}
+
+.foot-flex{
+    display: flex;
+}
+
+.footer-tel{
+    >div>p{
+        padding-left: 2vw;
+    }
+    >div>h2{
+        color: white;    
+    }
+}
+
+.footer-logo{
+    color:white;
+}
+
+/* Responsive pour petits écrans 
+@media screen and (max-width: 768px) {
+    .niveau1 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .niveau1 > li {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+
+    .niveau2,
+    .niveau3,
+    .niveau4 {
+        position: static;  empêche les sous-menus de sortir de l'écran 
+        width: 100%;
+    }
+
+    .niveau2 > li > a,
+    .niveau3 > li > a,
+    .niveau4 > li > a {
+        display: block;
+        width: 100%;
+    }
+}
+
+ Optionnel : s'assurer que html ne déborde pas 
+html {
+    overflow-x: hidden;
+}
+
+*/

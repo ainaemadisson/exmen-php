@@ -1,0 +1,58 @@
+
+
+
+#rounded-corner
+{
+	font-family: "Lucida Sans Unicode", "Lucida Grande", Sans-Serif;
+	font-size: 12px;
+	margin: 5px;
+	width: 480px;
+	text-align: left;
+	border-collapse: collapse;   /*bordur acot� de l'autre*/
+}
+#rounded-corner thead th.rounded-company
+{
+	background: #53c7c7 ;
+	/* border-top-left-radius: 5px; */
+}
+#rounded-corner thead th.rounded-q4
+{
+	background: #53c7c7 ;
+	/* border-top-right-radius: 5px; */
+}
+
+#rounded-corner{
+	border-top-left-radius: 5px;
+	border-top-right-radius: 5px;
+}
+
+#rounded-corner th
+{
+	padding: 8px;
+	font-weight: normal;
+	font-size: 13px;
+	color: white;
+	background: #53c7c7;
+	text-align : center;
+}
+#rounded-corner td
+{
+	padding: 8px;
+	background: #4cd6d6;
+	border-top: 1px solid #fff;
+	color: #669;
+	text-align:center;
+}
+#rounded-corner tfoot td.rounded-foot-left
+{
+	background: #e8edff ;
+}
+#rounded-corner tfoot td.rounded-foot-right
+{
+	background: #e8edff ;
+}
+#rounded-corner tbody tr:hover td
+{
+	background: #4dceeb;
+}
+ 
